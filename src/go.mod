@@ -17,9 +17,7 @@ require (
 	github.com/onsi/gomega v1.19.0 // indirect
 	github.com/pkg/errors v0.8.1
 	github.com/rifflock/lfshook v0.0.0-20180227222202-bf539943797a
-	github.com/sirupsen/logrus v1.0.6
+	github.com/sirupsen/logrus v1.8.3
 	github.com/tebeka/strftime v0.1.5 // indirect
-	gopkg.in/airbrake/gobrake.v2 v2.0.9 // indirect
-	gopkg.in/gemnasium/logrus-airbrake-hook.v2 v2.1.2 // indirect
 	gopkg.in/urfave/cli.v2 v2.0.0-20180128182452-d3ae77c26ac8
 )
